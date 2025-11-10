@@ -1,0 +1,6 @@
+ultralytics>=8.3.0
+opencv-python>=4.10.0
+numpy>=1.26.0
+tqdm>=4.66.0
+rich>=13.7.0
+pyyaml>=6.0.1

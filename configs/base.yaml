@@ -1,0 +1,34 @@
+# configs/base.yaml
+
+# I/O
+video_path: "inputs/v1.mp4"
+save_path: "outputs/run1.mp4"
+
+# Detector (mejor para objetos pequeños)
+detector:
+  model: "yolov8n.pt"
+  imgsz: 832
+  conf: 0.20
+  iou: 0.50
+
+# Distancia/TTC
+distance:
+  k_ped: 6000.0   # ajusta según tu resolución (más alto => distancias mayores)
+  smooth: 3
+
+ttc:
+  warn: 3.0       # T_WARN (s)
+  stop: 1.2       # T_STOP (s)
+  eps: 0.1
+
+# Persistencia temporal (suavizado de parpadeo)
+persistence:
+  iou_thr: 0.30
+  need: 3
+  forget: 3
+
+# Velocidad virtual
+speed_kmh:
+  advance: 35.0
+  warning: 20.0
+  stop: 0.0
